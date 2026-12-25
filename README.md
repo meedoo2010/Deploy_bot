@@ -2,7 +2,7 @@
 
 A Telegram bot that hosts your other Python bots: upload a `.py` or `.zip` file and manage it from chat.
 
-[![Deploy on Bot-Hosting](https://bot-hosting.net/assets/deploy-badge.svg)](https://bot-hosting.net/deploy?source=github&url=https://github.com/USERNAME/REPO)
+[![Deploy on Bot-Hosting](https://bot-hosting.net/assets/deploy-badge.svg)](https://bot-hosting.net/deploy?url=https://github.com/meedoo2010/Deploy_bot)
 
 ## Features
 - Multiple bots, each with its own libraries and logs
